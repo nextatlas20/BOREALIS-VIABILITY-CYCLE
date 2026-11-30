@@ -1,0 +1,6 @@
+lot_id	species	vault	latest_assay	germinated	total	rate_percent	status
+SV-404	Island flax	East	GA-105	35	50	70.0	MONITOR
+SV-401	Alpine aster	North	GA-102	85	100	85.0	VIABLE
+SV-403	Fen sedge	North	GA-104	90	100	90.0	RETEST
+SV-402	Desert marigold	South	GA-103	20	50	40.0	DISCARD
+SV-405	Prairie clover	South	—	—	—	—	UNTESTED
